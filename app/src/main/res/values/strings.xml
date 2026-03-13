@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lifecycle Demo</string>
+    <string name="title_text">Activity Lifecycle Demo</string>
+    <string name="hint_text">Rotate screen or press "Recreate Activity" to see destroy/create sequence.</string>
+    <string name="instance_template">Instance ID: %1$d</string>
+    <string name="btn_recreate">Recreate Activity</string>
+    <string name="btn_clear">Clear Log</string>
+</resources>
